@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "login": "ivan_ivanov",
+    "password": "qwerty123"
+  },
+  {
+    "id": 2,
+    "login": "anna_smith",
+    "password": "securePass456"
+  },
+  {
+    "id": 3,
+    "login": "alex_007",
+    "password": "mySecret789"
+  }
+]
